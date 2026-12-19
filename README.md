@@ -8,14 +8,18 @@ The cover shows a rider on a dark horse, looking out from a terrace over a moonl
 
 ## Download
 
-- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-5.epub) for phones, computers, and most reading apps.
-- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-5.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
+- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-5.epub) for phones, computers, and most reading apps.
+- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-5.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
 
-The same files are in this repository. Click a note number to open the note, then use the return mark to go back to the sentence.
+The same files are in this repository. The contents list opens with Burton’s tales, and each night from the Three Hundred and Fifty-eighth Night through the Five Hundred and Thirty-sixth Night sits under the tale where it begins. Poems are set so each verse stays readable on a phone or a Kobo. Click a note number to open the note, then use the return mark to go back to the sentence.
 
 ## What is in Volume 5
 
 Volume 5 opens with the Ebony Horse. It continues with Uns al-Wujud and the Wazir’s Daughter, then the shorter tales, including Abu al-Husn and his slave-girl Tawaddud. It closes with the Queen of the Serpents, the Adventures of Bulukiya, and the Story of Janshah.
+
+## Notes
+
+All 578 notes are linked. A note number opens the note at the end of that section, and the return mark goes back to the sentence.
 
 ## Other volumes
 
@@ -23,14 +27,14 @@ Volume 5 opens with the Ebony Horse. It continues with Uns al-Wujud and the Wazi
 - [Volume 2](https://github.com/downeasternman/thousand-nights-and-a-night-vol-2)
 - [Volume 3](https://github.com/downeasternman/thousand-nights-and-a-night-vol-3)
 - [Volume 4](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4)
-- [Volume 5](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5)
 - [Volume 6](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6)
 - [Volume 7](https://github.com/downeasternman/thousand-nights-and-a-night-vol-7)
+- [Volume 8](https://github.com/downeasternman/thousand-nights-and-a-night-vol-8)
 - [All Burton editions](https://downeasternman.github.io/burton-editions/)
 
 ## Support this edition
 
-If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 8–10 of the Nights and prepare the Pilgrimage as two volumes.
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights and prepare the Pilgrimage as two volumes.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
